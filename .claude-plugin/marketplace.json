@@ -1,0 +1,22 @@
+{
+  "name": "aeon-skills",
+  "owner": {
+    "name": "The aeon developers",
+    "email": "contact@aeon-toolkit.org"
+  },
+  "metadata": {
+    "description": "Agent skills for writing, reviewing and migrating Python time series machine learning code with aeon.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "aeon",
+      "description": "Core skill for time series classification, regression, clustering, forecasting, anomaly detection, segmentation and similarity search with aeon.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/aeon"
+      ]
+    }
+  ]
+}
